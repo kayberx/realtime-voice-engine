@@ -1,0 +1,105 @@
+{
+  "turns": [
+    {
+      "wav": 1,
+      "question": "给我推荐两种室内运动，先说名字，再讲做法",
+      "parts": [
+        {
+          "wav": 9,
+          "text": "瑜伽、跳绳。"
+        },
+        {
+          "wav": 10,
+          "text": "先做瑜伽，再练习跳绳。"
+        }
+      ],
+      "interruptAfter": 1,
+      "speechStart": 1770,
+      "speechEnd": 85685,
+      "interruptSample": 23200
+    },
+    {
+      "wav": 2,
+      "question": "等等，只讲第二种",
+      "parts": [
+        {
+          "wav": 11,
+          "text": "跳绳时双脚轻轻离地。"
+        }
+      ],
+      "speechStart": 1603,
+      "speechEnd": 34758
+    },
+    {
+      "pauseMs": 420,
+      "question": "这种运动需要什么器材",
+      "parts": [
+        {
+          "wav": 12,
+          "text": "需要一根跳绳。"
+        }
+      ],
+      "speechStart": 1668,
+      "speechEnd": 50746
+    },
+    {
+      "wav": 13,
+      "question": "请再说一遍",
+      "fault": "disconnect",
+      "speechStart": 1655,
+      "speechEnd": 23050
+    },
+    {
+      "wav": 13,
+      "question": "请再说一遍",
+      "parts": [
+        {
+          "wav": 14,
+          "text": "恢复正常。"
+        }
+      ],
+      "speechStart": 1655,
+      "speechEnd": 23050
+    }
+  ],
+  "expected": [
+    {
+      "role": "user",
+      "content": "给我推荐两种室内运动，先说名字，再讲做法"
+    },
+    {
+      "role": "assistant",
+      "content": "瑜伽、跳绳。"
+    },
+    {
+      "role": "user",
+      "content": "等等，只讲第二种"
+    },
+    {
+      "role": "assistant",
+      "content": "跳绳时双脚轻轻离地。"
+    },
+    {
+      "role": "user",
+      "content": "这种运动需要什么器材"
+    },
+    {
+      "role": "assistant",
+      "content": "需要一根跳绳。"
+    },
+    {
+      "role": "user",
+      "content": "请再说一遍"
+    },
+    {
+      "role": "user",
+      "content": "请再说一遍"
+    },
+    {
+      "role": "assistant",
+      "content": "恢复正常。"
+    }
+  ],
+  "seed": 7200,
+  "rate": 16000
+}

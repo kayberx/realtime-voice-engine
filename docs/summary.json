@@ -1,0 +1,415 @@
+{
+  "baseline": {
+    "n": 5,
+    "ok": 5,
+    "errors": {},
+    "peakMB": 787,
+    "loadMs": [],
+    "underflow": 0,
+    "firstMs": {
+      "n": 5,
+      "p50": 3141.41,
+      "p95": 4271.47
+    },
+    "asrMs": {
+      "n": 5,
+      "p50": 103.11,
+      "p95": 179.47
+    },
+    "cloudFirstMs": {
+      "n": 5,
+      "p50": 963.22,
+      "p95": 1117.91
+    },
+    "splitMs": {
+      "n": 5,
+      "p50": 117.35,
+      "p95": 289.53
+    },
+    "ttsMs": {
+      "n": 5,
+      "p50": 1503.68,
+      "p95": 2780.24
+    },
+    "queueMs": {
+      "n": 5,
+      "p50": 103.62,
+      "p95": 115.29
+    }
+  },
+  "pilot": {
+    "n": 10,
+    "ok": 3,
+    "errors": {
+      "curl 28": 3,
+      "curl 35": 4
+    },
+    "peakMB": 792,
+    "loadMs": [
+      4106.73
+    ],
+    "underflow": 0,
+    "firstMs": {
+      "n": 3,
+      "p50": 1858.71,
+      "p95": 2768.23
+    },
+    "asrMs": {
+      "n": 3,
+      "p50": 124.59,
+      "p95": 167.58
+    },
+    "cloudFirstMs": {
+      "n": 3,
+      "p50": 1209.76,
+      "p95": 1282.67
+    },
+    "splitMs": {
+      "n": 3,
+      "p50": 28.21,
+      "p95": 62.9
+    },
+    "ttsMs": {
+      "n": 3,
+      "p50": 370.65,
+      "p95": 461.8
+    },
+    "queueMs": {
+      "n": 3,
+      "p50": 23.97,
+      "p95": 29.01
+    }
+  },
+  "measured": {
+    "n": 40,
+    "ok": 40,
+    "errors": {},
+    "peakMB": 790,
+    "loadMs": [
+      4495.51
+    ],
+    "underflow": 0,
+    "firstMs": {
+      "n": 40,
+      "p50": 1448.55,
+      "p95": 1792.81
+    },
+    "asrMs": {
+      "n": 40,
+      "p50": 113.48,
+      "p95": 185.13
+    },
+    "cloudFirstMs": {
+      "n": 40,
+      "p50": 820.37,
+      "p95": 1206.18
+    },
+    "splitMs": {
+      "n": 40,
+      "p50": 29.96,
+      "p95": 42.22
+    },
+    "ttsMs": {
+      "n": 40,
+      "p50": 321.74,
+      "p95": 398.86
+    },
+    "queueMs": {
+      "n": 40,
+      "p50": 25.23,
+      "p95": 28.36
+    }
+  },
+  "extra": {
+    "n": 7,
+    "ok": 7,
+    "errors": {},
+    "peakMB": 795,
+    "loadMs": [
+      6943.05
+    ],
+    "underflow": 0,
+    "firstMs": {
+      "n": 7,
+      "p50": 1536.22,
+      "p95": 2044.6
+    },
+    "asrMs": {
+      "n": 7,
+      "p50": 93.25,
+      "p95": 181.51
+    },
+    "cloudFirstMs": {
+      "n": 7,
+      "p50": 839.38,
+      "p95": 1302.47
+    },
+    "splitMs": {
+      "n": 7,
+      "p50": 30.01,
+      "p95": 50.47
+    },
+    "ttsMs": {
+      "n": 7,
+      "p50": 301.91,
+      "p95": 312.53
+    },
+    "queueMs": {
+      "n": 7,
+      "p50": 24.61,
+      "p95": 30.79
+    }
+  },
+  "batch": {
+    "n": 57,
+    "ok": 50,
+    "errors": {
+      "curl 28": 3,
+      "curl 35": 4
+    },
+    "peakMB": 795,
+    "loadMs": [
+      4106.73,
+      4495.51,
+      6943.05
+    ],
+    "underflow": 0,
+    "firstMs": {
+      "n": 50,
+      "p50": 1499.58,
+      "p95": 2044.6
+    },
+    "asrMs": {
+      "n": 50,
+      "p50": 113.48,
+      "p95": 185.13
+    },
+    "cloudFirstMs": {
+      "n": 50,
+      "p50": 829.09,
+      "p95": 1282.67
+    },
+    "splitMs": {
+      "n": 50,
+      "p50": 29.92,
+      "p95": 50.47
+    },
+    "ttsMs": {
+      "n": 50,
+      "p50": 316.57,
+      "p95": 457.54
+    },
+    "queueMs": {
+      "n": 50,
+      "p50": 25.14,
+      "p95": 29.01
+    }
+  },
+  "attempts": 63,
+  "maxPerMinute": 8,
+  "compare": {
+    "whole": {
+      "firstMs": {
+        "n": 4,
+        "p50": 1727.84,
+        "p95": 1944.09
+      },
+      "gapMs": {
+        "n": 4,
+        "p50": 192.53,
+        "p95": 196.31
+      },
+      "underflow": 0
+    },
+    "stream": {
+      "firstMs": {
+        "n": 4,
+        "p50": 696.14,
+        "p95": 781.47
+      },
+      "gapMs": {
+        "n": 4,
+        "p50": 361.0,
+        "p95": 442.06
+      },
+      "underflow": 105
+    }
+  },
+  "tuned": {
+    "whole": {
+      "firstMs": {
+        "n": 4,
+        "p50": 1751.35,
+        "p95": 2281.49
+      },
+      "gapMs": {
+        "n": 4,
+        "p50": 183.28,
+        "p95": 200.69
+      },
+      "underflow": 0
+    },
+    "stream": {
+      "firstMs": {
+        "n": 4,
+        "p50": 826.21,
+        "p95": 1041.59
+      },
+      "gapMs": {
+        "n": 4,
+        "p50": 66.84,
+        "p95": 68.69
+      },
+      "underflow": 0
+    }
+  },
+  "final-compare": {
+    "whole": {
+      "firstMs": {
+        "n": 4,
+        "p50": 1465.81,
+        "p95": 1661.1
+      },
+      "gapMs": {
+        "n": 4,
+        "p50": 171.91,
+        "p95": 186.06
+      },
+      "underflow": 0
+    },
+    "stream": {
+      "firstMs": {
+        "n": 4,
+        "p50": 561.39,
+        "p95": 681.99
+      },
+      "gapMs": {
+        "n": 4,
+        "p50": 116.25,
+        "p95": 192.56
+      },
+      "underflow": 0
+    }
+  },
+  "interrupt": {
+    "n": 50,
+    "miss": 0,
+    "resumed": 0,
+    "clipped": 0,
+    "delayMs": {
+      "n": 50,
+      "p50": 65.6,
+      "p95": 79.83
+    },
+    "vadMs": {
+      "n": 50,
+      "p50": 65.54,
+      "p95": 79.8
+    },
+    "cancelMs": {
+      "n": 50,
+      "p50": 0.0,
+      "p95": 0.0
+    }
+  },
+  "pause": {
+    "350": {
+      "n": 30,
+      "cut": 16,
+      "waitMs": {
+        "n": 14,
+        "p50": 433.38,
+        "p95": 468.38
+      }
+    },
+    "700": {
+      "n": 30,
+      "cut": 0,
+      "waitMs": {
+        "n": 30,
+        "p50": 783.38,
+        "p95": 818.38
+      }
+    },
+    "950": {
+      "n": 30,
+      "cut": 0,
+      "waitMs": {
+        "n": 30,
+        "p50": 1033.38,
+        "p95": 1068.38
+      }
+    }
+  },
+  "echo": {
+    "0": {
+      "n": 30,
+      "falsePositive": 30,
+      "miss": 30,
+      "early": 30
+    },
+    "1": {
+      "n": 30,
+      "falsePositive": 29,
+      "miss": 20,
+      "early": 29
+    },
+    "2": {
+      "n": 30,
+      "falsePositive": 0,
+      "miss": 0,
+      "early": 0
+    }
+  },
+  "soak": {
+    "cancels": 360,
+    "disconnected": 360,
+    "elapsedMs": 1800000.4153,
+    "late": 360,
+    "outOfOrder": 360,
+    "peakMB": 14,
+    "pipe": {
+      "dropped": 2880,
+      "stale": 0,
+      "underflow": 360,
+      "waiting": 86040
+    },
+    "recovered": 360,
+    "repeatCancel": 360,
+    "ticks": 180000
+  },
+  "audio": {
+    "baseline": {
+      "dropped": 0,
+      "stale": 0,
+      "underflow": 0,
+      "waiting": 0
+    },
+    "jitter": {
+      "dropped": 8,
+      "stale": 1,
+      "underflow": 2,
+      "waiting": 1
+    }
+  },
+  "faults": {
+    "pipe": {
+      "dropped": 8,
+      "stale": 0,
+      "underflow": 0,
+      "waiting": 1
+    },
+    "recovered": [
+      "timeout",
+      "disconnect",
+      "overflow",
+      "cancel failed",
+      "noise"
+    ]
+  },
+  "binaries": {
+    "measure": "8b05c88d1a8a25d5a79941797e6721aefdb1edb959950898398391f703847530",
+    "release": "e08aaf0bba674f152755cad4302c4c19e29ff323230b07dd873e4ba29b384437",
+    "soak": "72dd3014af517e05baa9752b49b81d3a24a8563f2fe38574bd93a97b6ce9f6e4"
+  }
+}
